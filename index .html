@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The personal website of Mohammed Asif Haidari.">
+  <meta name="theme-color" content="#101b2d">
+  <title>Mohammed Asif Haidari | Personal Website</title>
+  <style>
+  .monogram img {
+  width: 100%;
+  height: 100%
+  object-fit: cover;
+  border-radius: 32px;
+  }
+    :root {
+      --ink: #172338;
+      --muted: #66758b;
+      --navy: #101b2d;
+      --navy2: #172944;
+      --blue: #477cf4;
+      --pale: #f3f6fb;
+      --line: #e3e9f2;
+      --white: #fff;
+      --radius: 18px;
+      --shadow: 0 16px 45px rgba(16,27,45,.08);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); background: var(--white);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      line-height: 1.7;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1100px, calc(100% - 44px)); margin: 0 auto; }
+    header {
+      position: sticky; top: 0; z-index: 5; background: rgba(16,27,45,.96);
+      backdrop-filter: blur(12px); color: white; border-bottom: 1px solid rgba(255,255,255,.1);
+    }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 22px; }
+    .brand { text-decoration: none; font-size: 1.02rem; font-weight: 750; letter-spacing: .2px; }
+    .brand span { color: #8eafff; }
+    nav { display: flex; align-items: center; gap: 25px; flex-wrap: wrap; }
+    nav a { color: #dce5f5; font-size: .9rem; text-decoration: none; transition: color .2s; }
+    nav a:hover, nav a:focus { color: #9bb8ff; }
+    .hero {
+      color: white; background:
+        radial-gradient(ellipse at 82% 22%, rgba(71,124,244,.26), transparent 34%),
+        linear-gradient(125deg, var(--navy), var(--navy2));
+      padding: 105px 0 110px; overflow: hidden;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.5fr .8fr; align-items: center; gap: 55px; }
+    .kicker { color: #a9c2ff; text-transform: uppercase; letter-spacing: 2.4px; font-size: .76rem; font-weight: 750; }
+    h1 { font-size: clamp(2.7rem, 6vw, 4.9rem); line-height: 1.08; letter-spacing: -2px; margin: 17px 0 22px; max-width: 760px; }
+    .hero p { color: #d3deef; max-width: 650px; font-size: 1.12rem; margin: 0; }
+    .actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 32px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 19px; border-radius: 9px; text-decoration: none; font-weight: 700; font-size: .93rem; }
+    .btn-primary { background: var(--blue); color: white; box-shadow: 0 8px 24px rgba(71,124,244,.25); }
+    .btn-outline { border: 1px solid rgba(255,255,255,.35); color: white; }
+    .monogram {
+      width: min(270px, 100%); aspect-ratio: 1; border-radius: 32px; margin: auto;
+      display: grid; place-items: center; border: 1px solid rgba(255,255,255,.22);
+      background: linear-gradient(145deg, rgba(255,255,255,.13), rgba(255,255,255,.035));
+      box-shadow: 0 25px 70px rgba(0,0,0,.18); transform: rotate(3deg);
+    }
+    .monogram strong { font-size: 5rem; letter-spacing: -7px; color: #eaf0ff; transform: rotate(-3deg); }
+    main section { padding: 82px 0; scroll-margin-top: 76px; }
+    .section-head { max-width: 680px; margin-bottom: 30px; }
+    .eyebrow { color: var(--blue); font-weight: 800; text-transform: uppercase; letter-spacing: 2px; font-size: .73rem; }
+    h2 { color: var(--navy); font-size: clamp(1.8rem, 4vw, 2.45rem); letter-spacing: -.7px; line-height: 1.2; margin: 9px 0 13px; }
+    .lead { color: var(--muted); margin: 0; }
+    .about-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: start; }
+    .note { background: var(--pale); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
+.note h3 { margin: 0 0 8px; color: var(--navy); }
+    .note p { color: var(--muted); margin: 0; }
+    .values { display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; }
+    .value { padding: 23px; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+    .value .number { color: var(--blue); font-weight: 800; font-size: .8rem; letter-spacing: 1px; }
+    .value h3 { margin: 8px 0 7px; color: var(--navy); }
+    .value p { color: var(--muted); font-size: .94rem; margin: 0; }
+    .soft { background: var(--pale); }
+    .contact-card { border-radius: 22px; background: var(--navy); color: white; padding: 38px; display: flex; align-items: center; justify-content: space-between; gap: 25px; }
+    .contact-card h2 { color: white; margin-top: 0; }
+    .contact-card p { color: #cbd7e9; margin-bottom: 0; }
+    .contact-card a { white-space: nowrap; }
+    footer { background: #0b1422; color: #aebbd0; padding: 25px 0; font-size: .88rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
+    @media (max-width: 760px) {
+      .nav { padding: 15px 0; align-items: flex-start; flex-direction: column; }
+      nav { gap: 12px 18px; }
+      .hero { padding: 75px 0; }
+      .hero-grid, .about-grid { grid-template-columns: 1fr; }
+      .monogram { width: 170px; border-radius: 24px; }
+      .monogram strong { font-size: 3.5rem; }
+      main section { padding: 62px 0; }
+      .values { grid-template-columns: 1fr; }
+      .contact-card { align-items: flex-start; flex-direction: column; padding: 27px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home">MOHAMMED ASIF <span>HAIDARI</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#interests">Interests</a>
+        <a href="#goals">My Goals</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker">My personal website</div>
+        <h1>Hello, I'm<br>Mohammed Asif Haidari.</h1>
+        <p>Welcome to my website. This is a place to share my story, interests, learning journey, and future goals.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#about">Discover my story</a>
+          <a class="btn btn-outline" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="monogram"> 
+	      <img src="asif . jpg.jfif" alt="Mohammed Asif Haidari ">
+		  </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="about">
+      <div class="wrap about-grid">
+        <div>
+          <div class="eyebrow">A little introduction</div>
+          <h2>About Me</h2>
+          <p class="lead">My name is Mohammed Asif Haidari. I created this website to introduce myself and share the things that matter to me. I believe that learning, patience, and hard work can open new opportunities.</p>
+          <p class="lead" style="margin-top:16px">I am interested in technology and personal development. I enjoy learning new skills, discovering useful ideas, and taking small steps towards my goals.</p>
+        </div>
+        <aside class="note">
+          <h3>My personal motto</h3>
+          <p>“Keep learning, keep growing, and never stop believing in your future.”</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="soft" id="interests">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">What I enjoy</div>
+          <h2>My Interests</h2>
+          <p class="lead">A few areas I enjoy exploring and learning more about.</p>
+        </div>
+        <div class="values">
+          <article class="value"><div class="number">01</div><h3>Technology</h3><p>Learning about computers, websites, and digital tools.</p></article>
+<article class="value"><div class="number">02</div><h3>Learning English</h3><p>Building my English skills and becoming a more confident communicator.</p></article>
+          <article class="value"><div class="number">03</div><h3>Creativity</h3><p>Sharing ideas, creating projects, and trying new things.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="goals">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Looking ahead</div>
+          <h2>My Goals</h2>
+          <p class="lead">I want to continue learning, improve my computer and communication skills, and create useful projects. This website will grow as I gain experience and achieve new goals.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft" id="contact">
+      <div class="wrap">
+        <div class="contact-card">
+          <div>
+            <div class="eyebrow">Let's connect</div>
+            <h2>Contact Me</h2>
+            <p>Thank you for visiting my personal website. You can contact me by email.</p>
+          </div>
+          <a class="btn btn-primary" href="mailto:muhammedasifhaidari@gmail.com">Send me an email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© 2026 Mohammed Asif Haidari</span>
+      <span>Personal Website · Built with HTML and CSS</span>
+    </div>
+  </footer>
+</body>
+</html>
